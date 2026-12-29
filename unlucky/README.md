@@ -2,7 +2,7 @@
 
 I wanted to settle a football argument with data instead of opinions. So I picked 120 of the best players since 2000 and scored every one of them on three kinds of bad luck.
 
-Video: [add YouTube link here]
+Video: [https://youtu.be/UbVm1VZFLvw)]
 
 ## The players
 
