@@ -4,7 +4,7 @@ Data projects about luck in football, using the same pool of 120 players: everyo
 
 | Folder | Question | Video |
 |---|---|---|
-| [unlucky](unlucky/) | Who is the unluckiest footballer of the 21st century? | [add YouTube link] |
+| [unlucky](unlucky/) | Who is the unluckiest footballer of the 21st century? | [https://youtu.be/UbVm1VZFLvw] |
 | lucky | Who is the luckiest? | Coming soon |
 
 Each folder has its own README explaining the data, the method and the results.
